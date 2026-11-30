@@ -1,0 +1,8 @@
+{
+  "n_uplink": 2,
+  "bandwidth_hz": 747192.6533735442,
+  "spectral_efficiency": 2.0,
+  "gain_db": 0.0,
+  "reference_capacity": 40.78506311503811,
+  "ul_energy_reference": 0.009171022742446562
+}

@@ -1,0 +1,51 @@
+{
+  "fifo_reserved_rule": {
+    "name": "fifo_reserved_rule",
+    "q": 0.9,
+    "batch": 8,
+    "wait_s": 0.1,
+    "guard": true
+  },
+  "fifo_ready_rule": {
+    "name": "fifo_ready_rule",
+    "q": 0.99,
+    "batch": 8,
+    "wait_s": 0.05,
+    "guard": true
+  },
+  "rr_rule": {
+    "name": "rr_rule",
+    "q": 0.95,
+    "batch": 4,
+    "wait_s": 0.05,
+    "guard": true
+  },
+  "live_edf_rule": {
+    "name": "live_edf_rule",
+    "q": 0.8,
+    "batch": 4,
+    "wait_s": 0.15,
+    "guard": true
+  },
+  "joint_rule": {
+    "name": "joint_rule",
+    "q": 0.9,
+    "batch": 4,
+    "wait_s": 0.05,
+    "guard": true
+  },
+  "joint_blind_rule": {
+    "name": "joint_blind_rule",
+    "q": 0.9,
+    "batch": 4,
+    "wait_s": 0.05,
+    "guard": true
+  },
+  "fixed_power_timeout": {
+    "name": "fixed_power_timeout",
+    "power": 0.2,
+    "batch": 8,
+    "wait_s": 0.02,
+    "reliability": 0.9
+  }
+}

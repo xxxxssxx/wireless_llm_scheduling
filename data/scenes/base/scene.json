@@ -1,0 +1,55 @@
+{
+  "seed": 20261123,
+  "size_m": 400.0,
+  "grid_size": 161,
+  "base_station_xy_m": [
+    35.0,
+    200.0
+  ],
+  "bs_height_m": 10.0,
+  "ue_height_m": 1.5,
+  "carrier_ghz": 3.5,
+  "path_loss_exponent": 3.0,
+  "blockage_loss_db": 18.0,
+  "shadow_std_db": 3.0,
+  "shadow_gaussian_kernel_sigma_m": 15.0,
+  "buildings_xmin_xmax_ymin_ymax_m": [
+    [
+      125.0,
+      175.0,
+      130.0,
+      270.0
+    ],
+    [
+      245.0,
+      295.0,
+      45.0,
+      135.0
+    ],
+    [
+      275.0,
+      325.0,
+      275.0,
+      365.0
+    ]
+  ],
+  "large_scale_model": "FSPL at 1 m + log-distance loss + one blockage penalty + correlated shadowing",
+  "small_scale_model": "independent unit-mean exponential power fading in every HARQ round (Rayleigh)",
+  "antenna_gain_db": 0.0,
+  "coverage_gain_cutoff": null,
+  "free_space_loss_1m_db": 43.32914410888889,
+  "valid_locations": 23170,
+  "total_grid_cells": 25921,
+  "region_names": [
+    "unblocked",
+    "blocked_near",
+    "blocked_far"
+  ],
+  "gain_db_quantiles": {
+    "min": -154.82799603938474,
+    "p10": -137.94138919158135,
+    "p50": -120.95021925921802,
+    "p90": -100.04187640642313,
+    "max": -70.5723527996265
+  }
+}

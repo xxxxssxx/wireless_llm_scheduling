@@ -1,0 +1,98 @@
+{
+  "scenario": {
+    "uplink": 2,
+    "slo_s": 0.5,
+    "rho": 0.7,
+    "case": "cluster2"
+  },
+  "grid_seed": 4010,
+  "grid_warmup_s": 20.0,
+  "grid_measure_s": 80.0,
+  "validation_seeds": [
+    4011,
+    4012,
+    4013
+  ],
+  "validation_warmup_s": 30.0,
+  "validation_measure_s": 160.0,
+  "validation_loads": [
+    0.65,
+    0.7,
+    0.72
+  ],
+  "grid": {
+    "q": [
+      0.8,
+      0.9,
+      0.95,
+      0.99,
+      1.0
+    ],
+    "batch": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "wait_ms": [
+      0,
+      5,
+      10,
+      20,
+      50,
+      100,
+      150,
+      200
+    ],
+    "guard": [
+      false,
+      true
+    ]
+  },
+  "grid_note": "For batch1, wait is irrelevant and evaluated only at zero; q=1 means maximum power.",
+  "survivors": "union of best4 by SLO and best4 by original utility for each method, plus original defaults",
+  "selection": "validation mean over all three loads/seeds; both SLO and utility winners retained",
+  "test_seeds_reserved": [
+    4100,
+    4101,
+    4102,
+    4103,
+    4104,
+    4105,
+    4106,
+    4107,
+    4108,
+    4109
+  ],
+  "test_cases_prespecified": [
+    [
+      "cluster2",
+      0.65
+    ],
+    [
+      "cluster2",
+      0.7
+    ],
+    [
+      "cluster2",
+      0.72
+    ],
+    [
+      "cluster2",
+      0.75
+    ],
+    [
+      "cluster8",
+      0.65
+    ]
+  ],
+  "test_warmup_s": 60.0,
+  "test_measure_s": 300.0,
+  "methods": [
+    "fifo_reserved_rule",
+    "fifo_ready_rule",
+    "rr_rule",
+    "live_edf_rule",
+    "joint_rule"
+  ]
+}

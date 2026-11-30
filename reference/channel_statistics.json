@@ -1,0 +1,18 @@
+{
+  "mean_rounds": 4.182446787767191,
+  "mean_service_s": 0.0490375605,
+  "spatial_round_variance": 149.47495214293485,
+  "homogeneous_round_variance": 3.182446787767191,
+  "between_location_round_variance": 146.29250535516766,
+  "one_round_success": 0.5637458891638005,
+  "harmonic_mean_gain_db": -134.54384222155218,
+  "mean_rounds_quantiles": [
+    1.0000012752995562,
+    1.0011286637732417,
+    1.1391229897924695,
+    7.958503463821243,
+    12.653879006292996,
+    39.21560691234201,
+    340.76335193134895
+  ]
+}

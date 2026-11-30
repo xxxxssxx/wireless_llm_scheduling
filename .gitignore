@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+outputs/
+results/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.dll
+*.so
+*.dylib
+*.log
